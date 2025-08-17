@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Login Screen", "Login Screen.csproj", "{98E7DFBA-E39D-41F3-87B4-EB2BC6E1B3BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "User", "..\User\User.csproj", "{C54CC226-3929-4018-911B-0B2DC4855EE7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Authentication", "..\Authentication\Authentication.csproj", "{C718CF88-8358-41D5-97CC-23A2C2B9A3CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98E7DFBA-E39D-41F3-87B4-EB2BC6E1B3BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98E7DFBA-E39D-41F3-87B4-EB2BC6E1B3BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98E7DFBA-E39D-41F3-87B4-EB2BC6E1B3BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98E7DFBA-E39D-41F3-87B4-EB2BC6E1B3BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C54CC226-3929-4018-911B-0B2DC4855EE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C54CC226-3929-4018-911B-0B2DC4855EE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C54CC226-3929-4018-911B-0B2DC4855EE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C54CC226-3929-4018-911B-0B2DC4855EE7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C718CF88-8358-41D5-97CC-23A2C2B9A3CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C718CF88-8358-41D5-97CC-23A2C2B9A3CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C718CF88-8358-41D5-97CC-23A2C2B9A3CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C718CF88-8358-41D5-97CC-23A2C2B9A3CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A9E9104E-1721-4F36-B2A9-BFF64D1816F3}
+	EndGlobalSection
+EndGlobal
