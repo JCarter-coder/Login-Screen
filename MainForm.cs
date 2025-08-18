@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using User;
-using Authentication;
+using Token;
 
 namespace Login_Screen
 {
@@ -37,14 +37,31 @@ namespace Login_Screen
                     // Get the input values from the FormInput form
                     string username = formInput.usernameInput;
                     string password = formInput.passwordInput;
-                    
-                    // Display the student's information in a message box
-                    MessageBox.Show("User Authenticated!");
+                    // Create an instance of a Token
+                    Token.Token auth = new Token.Token(username, password);
 
-                    // Once logged in, remove login button and show log off button
-                    buttonLogOff.Visible = true;
-                    buttonLogin.Visible = false;
-                    textBoxMain.Text = $"Welcome, {username}!\r\nYou are logged in successfully.";
+                    // Check if the user is authenticated
+                    if (auth.Status == true)
+                    {
+                        // Display login success in a message box
+                        MessageBox.Show("User Authenticated!");
+
+                        // If authentication is successful, display the user's first name
+                        textBoxMain.Text = auth.DisplayInfo() + "\r\n";
+                        textBoxMain.Text += $"Welcome, {auth.FName}!\r\nYou are logged in successfully.";
+
+                        // Remove login button and show log off button
+                        buttonLogOff.Visible = true;
+                        buttonLogin.Visible = false;
+
+                        return;
+                    }
+                    else
+                    {
+                        // If authentication fails, show a message to try again
+                        MessageBox.Show("Invalid username or password. Please try again.");
+                        return;
+                    }
                 }
             }
         }

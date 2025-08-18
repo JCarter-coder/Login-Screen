@@ -89,9 +89,9 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Authentication\Authentication.csproj">
+    <ProjectReference Include="..\Authentication\Token.csproj">
       <Project>{c718cf88-8358-41d5-97cc-23a2c2b9a3ce}</Project>
-      <Name>Authentication</Name>
+      <Name>Token</Name>
     </ProjectReference>
     <ProjectReference Include="..\User\User.csproj">
       <Project>{c54cc226-3929-4018-911b-0b2dc4855ee7}</Project>
